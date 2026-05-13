@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú Fogón Negro</title>
+  <link rel="icon" href="img/homepage/logo.png" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+  <header>
+    <!--Abner Díaz-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <img src="img/homepage/logo.png" alt="Logo Fogón Negro" height="40">
+          Fogón Negro
+        </a>
+        <button class="navbar-toggler" type="button"
+          data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Homepage</a></li>
+            <li class="nav-item"><a class="nav-link" href="quienes_somos.html">¿Quiénes somos?</a></li>
+            <li class="nav-item"><a class="nav-link" href="promociones.html">Promociones</a></li>
+            <li class="nav-item"><a class="nav-link active" href="menu.html">Menú</a></li>
+            <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            <li class="nav-item"><a class="nav-link" href="ubicación.html">Ubicación</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <hr>
+  </header>
+
+  <div class="container my-5">
+
+    <div class="text-center mb-5">
+      <h1 class="display-4 fw-bold">Nuestro Menú</h1>
+      <p class="text-muted fs-5">Cocina salvadoreña auténtica, preparada con amor y fuego de leña.</p>
+    </div>
+
+    <!-- ENTRADAS -->
+     <section id="menu-comidas">
+      <section class="mb-5 entradas" >
+      <h2 class="section-title border-bottom border-warning pb-2 mb-4">🌿 Entradas</h2>
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm plato-card">
+            <img src="img/menu/yuca.jpg" class="img-menu" alt="Yuca frita con chicharrón">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Yuca Frita con Chicharrón</h5>
+              <p class="card-text text-muted small">Yuca cocida y frita, acompañada de chicharrón crujiente, ensalada de repollo y salsa de tomate casera.</p>
+              <span class="badge bg-warning text-dark fs-6">$4.00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm plato-card">
+            <img src="img/menu/elote-loco.jpg" class="img-menu" alt="Elote loco">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Elote Loco</h5>
+              <p class="card-text text-muted small">Elote asado cubierto con mayonesa, queso rallado, salsa ketchup y chile en polvo. Antojo salvadoreño clásico.</p>
+              <span class="badge bg-warning text-dark fs-6">$3.00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm plato-card">
+            <img src="img/menu/sopa-de-frijoles.jpg" class="img-menu" alt="Sopa de frijoles">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Sopa de Frijoles</h5>
+              <p class="card-text text-muted small">Caldo espeso de frijoles rojos con chicharrón, crema y tortillas recién hechas. Ideal para comenzar.</p>
+              <span class="badge bg-warning text-dark fs-6">$3.50</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PLATOS FUERTES -->
+    <section class="mb-5">
+      <h2 class="section-title border-bottom border-warning pb-2 mb-4">🍽️ Platos Fuertes</h2>
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm plato-card">
+            <img src="img/menu/pupusas.jpg" class="img-menu" alt="Pupusas mixtas">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Pupusas Mixtas</h5>
+              <p class="card-text text-muted small">Rellenas de chicharrón, queso y frijol. Servidas con curtido de repollo y salsa de tomate. Precio por unidad.</p>
+              <span class="badge bg-warning text-dark fs-6">$1.50 c/u</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm plato-card">
+            <img src="img/menu/carneAsada.jpg" class="img-menu" alt="Carne asada al fogón">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Carne Asada al Fogón</h5>
+              <p class="card-text text-muted small">Corte de res marinado en achiote, ajo y especias criollas. Acompañada de arroz, ensalada y tortillas.</p>
+              <span class="badge bg-warning text-dark fs-6">$14.00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm plato-card">
+            <img src="img/menu/sopa-de-res.jpg" class="img-menu" alt="Sopa de res">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Sopa de Res</h5>
+              <p class="card-text text-muted small">Costilla de res con elote, yuca, güisquil y verduras en caldo de hueso. Viene con arroz y tortillas.</p>
+              <span class="badge bg-warning text-dark fs-6">$9.00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm plato-card">
+            <img src="img/menu/pollo-asado.jpg" class="img-menu" alt="Pollo asado">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Pollo Asado</h5>
+              <p class="card-text text-muted small">Pieza de pollo marinada en recado criollo, asada a la leña. Servida con papas fritas y ensalada.</p>
+              <span class="badge bg-warning text-dark fs-6">$10.00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm plato-card">
+            <img src="img/menu/camarones.jpg" class="img-menu" alt="Camarones al ajillo">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Camarones al Ajillo</h5>
+              <p class="card-text text-muted small">Camarones frescos salteados en mantequilla, ajo, limón y hierbas. Servidos con arroz blanco y pan.</p>
+              <span class="badge bg-warning text-dark fs-6">$13.00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm plato-card">
+            <img src="img/menu/combo-familiar.jpg" class="img-menu" alt="Combo familiar">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Combo Familiar</h5>
+              <p class="card-text text-muted small">Carne asada, pollo asado, 6 pupusas, arroz, ensalada y 4 bebidas. Perfecto para compartir en familia.</p>
+              <span class="badge bg-danger text-white fs-6">$20.00 🔥</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- POSTRES -->
+    <section class="mb-5">
+      <h2 class="section-title border-bottom border-warning pb-2 mb-4">🍮 Postres</h2>
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm plato-card">
+            <img src="img/menu/nuegados.jpg" class="img-menu" alt="Nuégados con miel">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Nuégados con Miel</h5>
+              <p class="card-text text-muted small">Buñuelos de yuca fritos bañados en miel de panela y canela. Un postre tradicional salvadoreño.</p>
+              <span class="badge bg-warning text-dark fs-6">$3.50</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm plato-card">
+            <img src="img/menu/quesadilla.jpg" class="img-menu" alt="Quesadilla salvadoreña">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Quesadilla Salvadoreña</h5>
+              <p class="card-text text-muted small">Pastel de arroz con queso duro y ajonjolí, horneado al estilo artesanal. Dulce y esponjoso.</p>
+              <span class="badge bg-warning text-dark fs-6">$2.50</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm plato-card">
+            <img src="img/menu/atol-de-elote.jpg" class="img-menu" alt="Atol de elote">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Atol de Elote</h5>
+              <p class="card-text text-muted small">Bebida caliente de maíz dulce, canela y azúcar. Reconfortante y perfecta para cerrar la comida.</p>
+              <span class="badge bg-warning text-dark fs-6">$2.00</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BEBIDAS -->
+    <section class="mb-5">
+      <h2 class="section-title border-bottom border-warning pb-2 mb-4">🥤 Bebidas</h2>
+      <div class="row g-4">
+
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm plato-card">
+            <img src="img/menu/horchata.jpg" class="img-menu" alt="Horchata">
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">Horchata</h5>
+              <p class="card-text text-muted small">Bebida de morro, cacao y especias. Refrescante y típicamente salvadoreña.</p>
+              <span class="badge bg-warning text-dark fs-6">$2.00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm plato-card">
+            <img src="img/menu/fresco-de-tamarindo.jpg" class="img-menu" alt="Fresco de tamarindo">
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">Fresco de Tamarindo</h5>
+              <p class="card-text text-muted small">Agua fresca natural de tamarindo con un toque de azúcar. Perfecta para el calor.</p>
+              <span class="badge bg-warning text-dark fs-6">$1.75</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm plato-card">
+            <img src="img/menu/limonada.jpg" class="img-menu" alt="Limonada natural">
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">Limonada Natural</h5>
+              <p class="card-text text-muted small">Limonada fresca exprimida al momento, con o sin gas. Muy refrescante.</p>
+              <span class="badge bg-warning text-dark fs-6">$1.75</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card h-100 shadow-sm plato-card">
+            <img src="img/menu/cerveza.jpg" class="img-menu" alt="Cerveza artesanal">
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">Cerveza Nacional</h5>
+              <p class="card-text text-muted small">Pilsener o Golden Light bien helada. La compañera perfecta de la carne asada.</p>
+              <span class="badge bg-warning text-dark fs-6">$2.50</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    </section>
+
+  </div>
+
+ <!--Abner Díaz-->
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+        <div class="row text-center text-md-start">
+
+            <!--DESCRIPCIÓN -->
+            <div class="col-md-3 mb-3">
+                <h5>Fogón Negro</h5>
+                <p class="descripcion">
+                    Restaurante especializado en brindar experiencias gastronómicas únicas en El Salvador.
+                </p>
+            </div>
+
+            <!--ENLACES -->
+            <div class="col-md-3 mb-3">
+                <h5>Enlaces</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html" class="text-white text-decoration-none">Inicio</a></li>
+                    <li><a href="menu.html" class="text-white text-decoration-none">Menú</a></li>
+                    <li><a href="promociones.html" class="text-white text-decoration-none">Promociones</a></li>
+                    <li><a href="contacto.html" class="text-white text-decoration-none">Contacto</a></li>
+                </ul>
+            </div>
+
+            <!--CONTACTO -->
+            <div class="col-md-3 mb-3">
+                <h5>Contacto</h5>
+                <p>📞 2200-0000
+                <p>📧 info@fogonnegro.com.sv</p>
+                <p>📍 San Salvador</p>
+                </p>
+            </div>
+
+         <!--REDES SOCIALES -->
+        <div class="col-md-3 mb-3">
+            <h5>Redes Sociales</h5>
+            <p>
+                <a href="https://www.facebook.com/fogonnegro" target="_blank" class="text-decoration-none">
+                    <i class="bi bi-facebook"></i> Facebook
+                </a><br>
+
+                <a href="https://www.instagram.com/fogonnegro" target="_blank" class="text-decoration-none">
+                    <i class="bi bi-instagram"></i> Instagram
+                </a><br>
+
+                <a href="https://wa.me/50322000000" target="_blank" class="text-decoration-none">
+                    <i class="bi bi-whatsapp"></i> WhatsApp
+                </a>
+            </p>
+        </div>
+
+        </div>
+
+        <!-- LÍNEA Y DERECHOS -->
+        <div class="text-center pt-3 border-top border-secondary">
+            <small>© 2026 Restaurante Fogón Negro | San Salvador, El Salvador</small>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

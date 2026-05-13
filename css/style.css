@@ -1,0 +1,598 @@
+:root {
+  --color-fuego:  #e25822;
+  --color-dorado: #f5a623;
+  --color-oscuro: #1a1a1a;
+  --color-crema:  #fdf8f2;
+  --transition:   0.3s ease;
+}
+
+/* ── RESET Y BASE ───────────────────────────────────────── */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: var(--color-crema);
+  color: #333;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Playfair Display', serif;
+}
+
+img {
+  display: block;
+}
+
+.galeria-img {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* ── NAVBAR ─────────────────────────────────────────────── */
+.navbar {
+  transition: box-shadow var(--transition);
+}
+
+.navbar.scrolled {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
+}
+
+.navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  letter-spacing: 0.5px;
+  transition: opacity var(--transition);
+}
+
+.navbar-brand:hover {
+  opacity: 0.85;
+}
+
+.nav-link {
+  font-weight: 400;
+  letter-spacing: 0.3px;
+}
+
+/* ── HERO SECTION ───────────────────────────────────────── */
+.hero-section {
+  position: relative;
+  height: 85vh;
+  min-height: 480px;
+  overflow: hidden;
+  margin-top: 56px;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+#hero-portada {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+}
+
+.hero-texto {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
+  animation: fadeInUp 1s ease both;
+  padding: 0 1rem;
+  max-width: 800px;
+}
+
+.hero-texto h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  margin-bottom: 1rem;
+  color: var(--color-dorado);
+  text-shadow: 2px 4px 16px rgba(0,0,0,0.85), 0 0 40px rgba(0,0,0,0.6);
+}
+
+.hero-texto .lead {
+  font-size: clamp(1rem, 2.5vw, 1.4rem);
+  font-weight: 400;
+  color: #fdf8f2;
+  text-shadow: 1px 2px 12px rgba(0,0,0,0.95);
+  background: rgba(0, 0, 0, 0.28);
+  padding: 0.3rem 0.8rem;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(35px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── TÍTULOS DE SECCIÓN ─────────────────────────────────── */
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
+  margin-bottom: 1.25rem;
+  color: var(--color-oscuro);
+}
+
+/* ── CARDS DE PLATOS — homepage y menú ─────────────────── */
+.plato-card {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.07);
+  transition: transform var(--transition), box-shadow var(--transition);
+  background: #fff;
+}
+
+.plato-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.13);
+}
+
+/* Imágenes homepage */
+.img-home {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+  transition: transform 0.4s ease;
+}
+
+.plato-card:hover .img-home {
+  transform: scale(1.05);
+}
+
+/* Imágenes menú */
+.img-menu {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+  transition: transform 0.4s ease;
+}
+
+.plato-card:hover .img-menu {
+  transform: scale(1.05);
+}
+
+/* ── CARDS DE PROMOCIONES ───────────────────────────────── */
+.promo-card {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid transparent;
+  transition: transform var(--transition),
+              box-shadow var(--transition),
+              border-color var(--transition);
+  background: #fff;
+}
+
+.promo-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--color-dorado);
+  box-shadow: 0 0 22px rgba(245, 166, 35, 0.28);
+}
+
+.promo-card .card-img-top {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+}
+
+/* ── SECCIÓN "POR QUÉ ELEGIRNOS" ───────────────────────── */
+.icono-feature {
+  font-size: 2.8rem;
+  display: inline-block;
+  transition: transform var(--transition);
+  line-height: 1;
+}
+
+.icono-feature:hover {
+  transform: scale(1.2) rotate(-5deg);
+}
+
+/* ── GALERÍA — animación diferente por sección ──────────── */
+
+/* Sección Platos: zoom suave */
+.galeria-platos .galeria-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 14px;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  cursor: default;
+}
+
+.galeria-platos .galeria-img:hover {
+  transform: scale(1.06);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* Sección Restaurante: brillo y leve rotación */
+.galeria-restaurante .galeria-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 14px;
+  transition: transform 0.4s ease, filter 0.4s ease;
+  cursor: default;
+}
+
+.galeria-restaurante .galeria-img:hover {
+  transform: scale(1.04) rotate(1deg);
+  filter: brightness(1.1);
+}
+
+/* Sección Eventos: sube y oscurece */
+.galeria-eventos .galeria-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 14px;
+  transition: transform 0.35s ease, filter 0.35s ease;
+  cursor: default;
+}
+
+.galeria-eventos .galeria-img:hover {
+  transform: translateY(-6px);
+  filter: brightness(0.82);
+}
+
+/* Galería previa en homepage */
+.galeria-home .img-fluid {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 14px;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.galeria-home .img-fluid:hover {
+  transform: scale(1.04);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.galeria-home .galeria-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 14px;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.galeria-home .galeria-img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* ── IMÁGENES QUIÉNES SOMOS ─────────────────────────────── */
+
+.img-historia {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 16px;        /* borde redondo */
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.img-historia:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Equipo */
+img.rounded-circle {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  object-position: center;
+  border: 3px solid var(--color-dorado);
+  transition: transform var(--transition), box-shadow var(--transition);
+  display: block;      
+  margin: 0 auto;       
+}
+
+img.rounded-circle:hover {
+  transform: scale(1.07);
+  box-shadow: 0 6px 20px rgba(226, 88, 34, 0.3);
+}
+
+/* Local exterior e interior */
+.img-local {
+  width: 100%;
+  height: 280px;          /* altura fija igual para ambas */
+  object-fit: cover;
+  object-position: center;
+  border-radius: 14px;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.img-local:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.18);
+}
+
+/* ── IMÁGENES CONTACTO ──────────────────────────────────── */
+.img-contacto {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 14px;
+}
+
+/* ── IMÁGENES UBICACIÓN ─────────────────────────────────── */
+.img-exterior {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 14px;
+}
+
+.img-mapa {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+/* ── IMAGEN HAPPY HOUR ──────────────────────────────────── */
+.img-happy-hour {
+  width: 100%;
+  height: 220px;          
+  object-fit: cover;
+  object-position: center;
+  border-radius: 14px;
+}
+
+/* ── FORMULARIO DE CONTACTO ─────────────────────────────── */
+.form-control,
+.form-select {
+  border-radius: 10px;
+  border: 1px solid #ced4da;
+  padding: 0.6rem 0.85rem;
+  transition: border-color var(--transition), box-shadow var(--transition);
+  font-family: 'Lato', sans-serif;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--color-dorado);
+  box-shadow: 0 0 0 0.22rem rgba(245, 166, 35, 0.28);
+  outline: none;
+}
+
+/* ── BOTONES ────────────────────────────────────────────── */
+.btn-warning {
+  background-color: var(--color-dorado);
+  border: none;
+  border-radius: 10px;
+  letter-spacing: 0.4px;
+  font-weight: 700;
+  transition: background-color var(--transition), transform 0.2s;
+}
+
+.btn-warning:hover {
+  background-color: var(--color-fuego);
+  color: #fff;
+  transform: scale(1.03);
+}
+
+.btn-dark {
+  border-radius: 10px;
+  transition: background-color var(--transition), transform 0.2s;
+}
+
+.btn-dark:hover {
+  transform: scale(1.03);
+  background-color: #333;
+}
+
+.btn-outline-dark {
+  border-radius: 10px;
+  transition: all var(--transition);
+}
+
+.btn-outline-dark:hover {
+  transform: scale(1.03);
+}
+
+/* ── TABLA DE HORARIOS ──────────────────────────────────── */
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+  font-family: 'Lato', sans-serif;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > td {
+  background-color: rgba(245, 166, 35, 0.09);
+}
+
+.table-bordered {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.table th,
+.table td {
+  padding: 0.75rem 1rem;
+  vertical-align: middle;
+}
+
+/* ── CARDS QUIÉNES SOMOS ────────────────────────────────── */
+.card.border-warning {
+  border-color: var(--color-dorado) !important;
+  border-width: 2px !important;
+  border-radius: 16px;
+  transition: transform var(--transition), box-shadow var(--transition); /* agrega transform */
+}
+
+.card.border-warning:hover {
+  box-shadow: 0 8px 28px rgba(245, 166, 35, 0.2);
+  transform: translateY(-6px);   /* agrega esta línea */
+}
+
+/* ── CARDS UBICACIÓN ────────────────────────────────────── */
+.card.border-warning.shadow {
+  border-radius: 14px;
+  transition: transform var(--transition);
+}
+
+.card.border-warning.shadow:hover {
+  transform: translateX(4px);
+}
+
+/* ── FOOTER ─────────────────────────────────────────────── */
+footer {
+  margin-top: auto;
+}
+
+footer h5 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.05rem;
+  margin-bottom: 0.75rem;
+  color: var(--color-dorado);
+}
+
+footer a {
+  transition: color var(--transition);
+}
+
+footer a:hover {
+  color: var(--color-dorado) !important;
+}
+
+.descripcion {
+  font-size: 0.875rem;
+  color: #aaa;
+  line-height: 1.65;
+}
+
+footer .border-secondary {
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+/* ── BADGE ──────────────────────────────────────────────── */
+.badge.bg-warning {
+  border-radius: 8px;
+  font-weight: 700;
+  padding: 0.45em 0.85em;
+}
+
+/* ── SCROLLBAR ──────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-dorado);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-fuego);
+}
+
+/* ── SELECCIÓN DE TEXTO ─────────────────────────────────── */
+::selection {
+  background: rgba(245, 166, 35, 0.35);
+  color: var(--color-oscuro);
+}
+
+/* ── RESPONSIVE ─────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .hero-section {
+    height: 65vh;
+  }
+
+  .img-home {
+    height: 185px;
+  }
+
+  .img-menu {
+    height: 180px;
+  }
+
+  .promo-card .card-img-top {
+    height: 170px;
+  }
+
+  .galeria-platos .galeria-img,
+  .galeria-restaurante .galeria-img,
+  .galeria-eventos .galeria-img {
+    height: 175px;
+  }
+
+  .galeria-home .img-fluid {
+    height: 180px;
+  }
+
+  .img-historia {
+    height: 230px;
+  }
+
+  .img-local {
+    height: 210px;
+  }
+
+  .img-exterior {
+    height: 240px;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    height: 55vh;
+  }
+
+  .hero-texto h1 {
+    font-size: 1.7rem;
+  }
+
+  .img-home,
+  .img-menu {
+    height: 165px;
+  }
+}
+
+/* ── JS HELPER — pegar antes del </body> en cada página ─── */
+/*
+  <script>
+    window.addEventListener('scroll', () => {
+      document.querySelector('.navbar')
+        .classList.toggle('scrolled', window.scrollY > 50);
+    });
+  </script>
+*/
